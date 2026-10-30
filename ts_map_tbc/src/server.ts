@@ -3156,7 +3156,8 @@ app.get('/', async (req: Request, res: Response): Promise<void> => {
         // Teleport commands copied to the clipboard when a pin is clicked
         var NPCBOT_GO_CMD = ".npcb go";
         var GO_XYZ_CMD    = ".go xyz";
-        var GONAME_CMD    = ".goname";
+        // Teleport-to-a-named-player command; mangoszero renamed .goname to .appear
+        var GONAME_CMD    = "${SELECTED_SERVER === ServerType.MANGOSZERO ? '.appear' : '.goname'}";
 
         // Gap between the cursor and a tooltip sitting above it
         var TIP_CURSOR_GAP = 8;
