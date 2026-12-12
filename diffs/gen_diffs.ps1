@@ -8,23 +8,23 @@ if (-not $codeRootDir) {
 # Define diff pairs
 $diffPairs = @(
     @{
-        Path1 = "$codeRootDir/Code2/Python/wander_nodes_util/py_map/app.py"
-        Path2 = "$codeRootDir/Code2/Python/wander_nodes_util/py_map/app_cmangos.py"
+        Path1 = "$codeRootDir/dev/py/wander_nodes_util/py_map/app.py"
+        Path2 = "$codeRootDir/dev/py/wander_nodes_util/py_map/app_cmangos.py"
         Out   = "diff_app_py.diff"
     },
     @{
-        Path1 = "$codeRootDir/Code2/Python/wander_nodes_util/py_map/templates/index.html"
-        Path2 = "$codeRootDir/Code2/Python/wander_nodes_util/py_map/templates/index_cmangos.html"
+        Path1 = "$codeRootDir/dev/py/wander_nodes_util/py_map/templates/index.html"
+        Path2 = "$codeRootDir/dev/py/wander_nodes_util/py_map/templates/index_cmangos.html"
         Out   = "diff_index_html.diff"
     },
     @{
-        Path1 = "$codeRootDir/Code2/Python/wander_nodes_util/ts_map/src/server.ts"
-        Path2 = "$codeRootDir/Code2/Python/wander_nodes_util/ts_map_tbc/src/server.ts"
+        Path1 = "$codeRootDir/dev/py/wander_nodes_util/ts_map/src/server.ts"
+        Path2 = "$codeRootDir/dev/py/wander_nodes_util/ts_map_tbc/src/server.ts"
         Out   = "diff_server_ts.diff"
     },
     @{
-        Path1 = "$codeRootDir/Code2/Python/wander_nodes_util/js_map/server.js"
-        Path2 = "$codeRootDir/Code2/Python/wander_nodes_util/js_map_tbc/server.js"
+        Path1 = "$codeRootDir/dev/py/wander_nodes_util/js_map/server.js"
+        Path2 = "$codeRootDir/dev/py/wander_nodes_util/js_map_tbc/server.js"
         Out   = "diff_server_js.diff"
     }
 )

@@ -8,7 +8,7 @@ from os.path import exists
 # python -m pip install mysql-connector-python
 
 # Cron example:
-# */5 * * * * /usr/bin/python3 /home/jonas/Code2/Javascript/player_characters/py_insert.py > /home/jonas/wander_cron_log.txt 2>&1
+# */5 * * * * /usr/bin/python3 /home/jonas/dev/js/player_characters/py_insert.py > /home/jonas/wander_cron_log.txt 2>&1
 
 N = 150 # Amount of wandering bots
 server_path = "/home/jonas/tcore/bin"

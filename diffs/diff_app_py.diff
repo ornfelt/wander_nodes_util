@@ -1,7 +1,7 @@
-﻿diff --git a/C:/Users/jonas//Code2/Python/wander_nodes_util/py_map/app.py b/C:/Users/jonas//Code2/Python/wander_nodes_util/py_map/app_cmangos.py
+﻿diff --git a/C:/Users/jonas//dev/py/wander_nodes_util/py_map/app.py b/C:/Users/jonas//dev/py/wander_nodes_util/py_map/app_cmangos.py
 index 2f7a446..235485d 100644
---- a/C:/Users/jonas//Code2/Python/wander_nodes_util/py_map/app.py
-+++ b/C:/Users/jonas//Code2/Python/wander_nodes_util/py_map/app_cmangos.py
+--- a/C:/Users/jonas//dev/py/wander_nodes_util/py_map/app.py
++++ b/C:/Users/jonas//dev/py/wander_nodes_util/py_map/app_cmangos.py
 @@ -3,40 +3,50 @@ import pymysql
  import socket
  import json

@@ -13,9 +13,9 @@ if ([string]::IsNullOrWhiteSpace($mysqlRootPwd)) {
 
 # Files to modify
 $files = @(
-    Join-Path $codeRootDir 'Code2/Python/wander_nodes_util/py_map/app_cmangos.py'
-    Join-Path $codeRootDir 'Code2/Python/wander_nodes_util/js_map_tbc/server.js'
-    Join-Path $codeRootDir 'Code2/Python/wander_nodes_util/ts_map_tbc/src/server.ts'
+    Join-Path $codeRootDir 'dev/py/wander_nodes_util/py_map/app_cmangos.py'
+    Join-Path $codeRootDir 'dev/py/wander_nodes_util/js_map_tbc/server.js'
+    Join-Path $codeRootDir 'dev/py/wander_nodes_util/ts_map_tbc/src/server.ts'
 )
 
 # UTF-8 without BOM encoding

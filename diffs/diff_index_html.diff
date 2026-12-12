@@ -1,7 +1,7 @@
-﻿diff --git a/C:/Users/jonas//Code2/Python/wander_nodes_util/py_map/templates/index.html b/C:/Users/jonas//Code2/Python/wander_nodes_util/py_map/templates/index_cmangos.html
+﻿diff --git a/C:/Users/jonas//dev/py/wander_nodes_util/py_map/templates/index.html b/C:/Users/jonas//dev/py/wander_nodes_util/py_map/templates/index_cmangos.html
 index 7fd8182..441be29 100644
---- a/C:/Users/jonas//Code2/Python/wander_nodes_util/py_map/templates/index.html
-+++ b/C:/Users/jonas//Code2/Python/wander_nodes_util/py_map/templates/index_cmangos.html
+--- a/C:/Users/jonas//dev/py/wander_nodes_util/py_map/templates/index.html
++++ b/C:/Users/jonas//dev/py/wander_nodes_util/py_map/templates/index_cmangos.html
 @@ -375,10 +375,12 @@
          // Configuration variables from Flask
          var current_map = 0;

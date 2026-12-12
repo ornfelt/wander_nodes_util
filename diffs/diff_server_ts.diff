@@ -1,7 +1,7 @@
-﻿diff --git a/C:/Users/jonas//Code2/Python/wander_nodes_util/ts_map/src/server.ts b/C:/Users/jonas//Code2/Python/wander_nodes_util/ts_map_tbc/src/server.ts
+﻿diff --git a/C:/Users/jonas//dev/py/wander_nodes_util/ts_map/src/server.ts b/C:/Users/jonas//dev/py/wander_nodes_util/ts_map_tbc/src/server.ts
 index 0f9ea2a..563eb5b 100644
---- a/C:/Users/jonas//Code2/Python/wander_nodes_util/ts_map/src/server.ts
-+++ b/C:/Users/jonas//Code2/Python/wander_nodes_util/ts_map_tbc/src/server.ts
+--- a/C:/Users/jonas//dev/py/wander_nodes_util/ts_map/src/server.ts
++++ b/C:/Users/jonas//dev/py/wander_nodes_util/ts_map_tbc/src/server.ts
 @@ -7,41 +7,33 @@ const app = express();
  const PORT = 5000;
  
